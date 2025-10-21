@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrap {
+    .header-wrap {
+        background-image: linear-gradient(rgba(255, 0, 0, 0.212), gray, rgba(24, 12, 189, 0.527));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px;
+    
+        &>.logo {
+            img {
+                width: 100px;
+            }
+        }
+    
+        &>.nav-links {
+            ul {
+                display: flex;
+                align-items: center;
+                column-gap: 20px;
+    
+                li {
+                    list-style-type: none;
+    
+                    a {
+                        text-decoration: none;
+                    }
+                }
+            }
+        }
+    }
+    
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        row-gap: 15px;
+        list-style-type: none;
+        margin-top: 0px;
+        padding: 50px;
+        background-image: linear-gradient(rgba(255, 0, 0, 0.212), gray, rgba(24, 12, 189, 0.527));
+    }
+}
+
+@media (min-width: 200px) and (max-width: 650px) {
+    .wrap {
+        .header-wrap {
+            background-image: linear-gradient(rgba(255, 0, 0, 0.212), gray, rgba(24, 12, 189, 0.527));
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+        // This section is for logo & nav-links
+            &>.logo {
+                img {
+                    width: 100px;
+                }
+            }
+        
+            &>.nav-links {
+                ul {
+                    display: flex;
+                    align-items: center;
+                    column-gap: 20px;
+        
+                    li {
+                        list-style-type: none;
+        
+                        a {
+                            text-decoration: none;
+                        }
+                    }
+                }
+            }
+        }
+        
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            flex-direction: column;
+            row-gap: 15px;
+            list-style-type: none;
+            margin-top: 0px;
+            padding: 15px;
+            background-image: linear-gradient(rgba(255, 0, 0, 0.212), gray, rgba(24, 12, 189, 0.527));
+        }
+    }
+    
+}
